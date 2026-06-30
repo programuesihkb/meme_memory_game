@@ -1,0 +1,57 @@
+.navbar{
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  display: flex;
+  justify-content: space-between;
+  height: 4rem;
+
+  .navbar-title{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-left: 2rem;
+    display: flex;
+    align-items: center;
+  }
+
+  @media (max-width: 600px) {
+    .navbar-title {
+      font-size: 1.1rem;
+      margin-left: 1rem;
+    }
+  }
+}
+
+.memory-board{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  grid-gap: 1rem;
+  padding: 1rem;
+
+  @media (max-width: 600px) {
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+    grid-gap: 0.75rem;
+    padding: 0.75rem;
+  }
+}
+
+.loading-container{
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 20rem;
+}
+
+.loading-spinner{
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid var(--accent-subtle);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+  will-change: transform;
+}
+
+@keyframes spin{
+  to { transform: rotate(360deg); }
+}

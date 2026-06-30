@@ -1,0 +1,53 @@
+.memory-card{
+    background-color: var(--bg-dark);
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(23, 37, 90, 0.15);
+    cursor: pointer;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    height: 20rem;
+
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+    &:hover{
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(23, 37, 90, 0.22);
+    }
+
+    &:active{
+        transform: translateY(-1px);
+        box-shadow: 0 4px 10px rgba(23, 37, 90, 0.15);
+    }
+
+    .meme-image{
+        flex: 1;
+        min-height: 0;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .meme-title{
+        flex-shrink: 0;
+        min-height: 4rem;
+        padding: 0 0.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 0.78rem;
+        color: var(--text-light);
+        overflow: hidden;
+        letter-spacing: 0.02em;
+    }
+
+    @media (max-width: 600px) {
+        height: 15rem;
+
+        .meme-title {
+            min-height: 3rem;
+            font-size: 0.7rem;
+        }
+    }
+}
