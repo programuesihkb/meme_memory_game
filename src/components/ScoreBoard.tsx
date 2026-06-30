@@ -9,7 +9,7 @@ const ScoreBoard = (
     <div className="score-board-container">
         <h3 className="rules">Get points by clicking on an image but don't click on any more than once!</h3>
         <div className="category-dropdown">
-            <p>Choose GIF Weapon of choice:</p>
+            <p>GIF Weapon of choice:</p>
             <select className="category-select" value={category} onChange={(e) => setCategory(e.target.value)}>
                 <option value="classic+meme">Classic Meme</option>
                 <option value="trending">Trending</option>
